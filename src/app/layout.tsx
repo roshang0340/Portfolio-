@@ -19,6 +19,13 @@ export const metadata: Metadata = {
   description: "Explore the developer portfolio of Roshan G, featuring production AI SaaS applications (Smart Reminder, AI List Maker), AWS cloud configurations, and GitHub analytics. Powered by Gemini AI.",
   keywords: ["Roshan G", "Developer Portfolio", "Full-Stack Engineer", "AI Developer", "SaaS Developer", "AWS Certified Cloud Practitioner", "Mailam Engineering College", "Smart Reminder App"],
   authors: [{ name: "Roshan G" }],
+  icons: {
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+    ],
+    shortcut: "/favicon.svg",
+    apple: "/favicon.svg",
+  },
   openGraph: {
     title: "Roshan G Portfolio",
     description: "Explore the developer portfolio of Roshan G, featuring production AI SaaS applications.",
