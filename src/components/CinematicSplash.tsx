@@ -633,7 +633,7 @@ export default function CinematicSplash({ onFinish }: CinematicSplashProps) {
           className="pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-center px-6 text-center"
         >
           <h2 className="font-display text-4xl sm:text-6xl font-semibold tracking-[-0.04em] text-[#f7f5f0]">
-            Roshan G.
+            Roshan G
           </h2>
           <p className="mt-3 font-sans text-sm sm:text-base font-medium tracking-[0.06em] text-[#cfc9dc]">
             Full-Stack Developer &amp; AI Product Builder

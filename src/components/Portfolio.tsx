@@ -114,12 +114,12 @@ export default function Portfolio() {
         <a
           className="brand brand-profile"
           href="#home"
-          aria-label="Roshan G. homepage"
+          aria-label="Roshan G homepage"
         >
           <span className="brand-avatar-wrap">
             <Image
               src="/images/profile.jpg"
-              alt="Roshan G."
+              alt="Roshan G"
               width={48}
               height={48}
               className="brand-avatar"
@@ -187,7 +187,7 @@ export default function Portfolio() {
               <ArrowUpRight size={13} />
             </a>
             <p className="hero-eyebrow">
-              ROSHAN G. · FULL-STACK DEVELOPER &amp; AI PRODUCT BUILDER
+              ROSHAN G · FULL-STACK DEVELOPER &amp; AI PRODUCT BUILDER
             </p>
             <h1>
               Building ideas
@@ -486,7 +486,7 @@ export default function Portfolio() {
               href={profile.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Good ideas begin with a conversation — message Roshan G. on LinkedIn"
+              aria-label="Good ideas begin with a conversation — message Roshan G on LinkedIn"
             >
               <div className="contact-art-circle">
                 <ArrowUpRight size={66} strokeWidth={1} />
@@ -503,7 +503,7 @@ export default function Portfolio() {
             R<span>.</span>G
           </a>
           <span>
-            © {new Date().getFullYear()} Roshan G. · Designed with intention.
+            © {new Date().getFullYear()} Roshan G · Designed with intention.
           </span>
           <a href="#home">
             Back to top <ArrowUpRight size={15} />

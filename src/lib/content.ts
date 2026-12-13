@@ -22,7 +22,7 @@ export type Project = {
 };
 
 export const profile = {
-  name: "Roshan G.",
+  name: "Roshan G",
   role: "Full-Stack Developer & AI Product Builder",
   bio: "I build thoughtful digital products where engineering, artificial intelligence and practical problems meet. Currently pursuing Computer Science and Business Systems, with a focus on building, shipping and learning in public.",
   tagline: "Ideas deserve to become useful products.",

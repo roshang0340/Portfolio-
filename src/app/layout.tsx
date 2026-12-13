@@ -26,12 +26,12 @@ const siteUrl =
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Roshan G. — Full-Stack Developer & AI Product Builder",
+  title: "Roshan G — Full-Stack Developer & AI Product Builder",
   description:
-    "Explore Roshan G.'s full-stack applications, AI experiments, professional experience and selected projects.",
+    "Explore Roshan G's full-stack applications, AI experiments, professional experience and selected projects.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Roshan G. — Developer & AI Product Builder",
+    title: "Roshan G — Developer & AI Product Builder",
     description: "Selected projects, experience and experiments.",
     type: "website",
     url: siteUrl,
