@@ -17,6 +17,7 @@ export type Project = {
   stack: string[];
   github?: string;
   demo?: string;
+  apk?: string;
   accent: string;
   kind: ProjectKind;
 };
@@ -104,6 +105,7 @@ const rawProjects: Project[] = [
       "Android travel-tracking application focused on journey recording and travel management.",
     stack: ["Android", "Location", "Maps"],
     github: "https://github.com/roshang0340/Travel-Tracker",
+    apk: "https://drive.google.com/file/d/1q5Y48782JU8T_YjV0aKeLe5iV10h0fpa/view?usp=drivesdk",
     accent: "#576296",
     kind: "travel",
   },

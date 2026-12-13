@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowUpRight, Github } from "lucide-react";
+import { ArrowUpRight, Download, Github } from "lucide-react";
 import type { Project } from "@/lib/content";
 import ProjectVisual from "./ProjectVisual";
 
@@ -88,7 +88,7 @@ export default function ProjectsSection({ projects }: ProjectsSectionProps) {
                 </ul>
 
                 {/* Verified Actions Footer */}
-                {(project.demo || project.github) && (
+                {(project.demo || project.apk || project.github) && (
                   <div className="mt-auto pt-5 border-t border-[#eceae2] flex flex-wrap items-center gap-3">
                     {project.demo && (
                       <a
@@ -99,6 +99,17 @@ export default function ProjectsSection({ projects }: ProjectsSectionProps) {
                       >
                         Live Demo
                         <ArrowUpRight size={15} aria-hidden="true" />
+                      </a>
+                    )}
+                    {project.apk && (
+                      <a
+                        href={project.apk}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#16171e] px-4 py-2.5 font-sans text-[14px] font-semibold text-[#faf9f5] transition-colors duration-200 hover:bg-[#31255a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6e56cf]"
+                      >
+                        <Download size={15} aria-hidden="true" />
+                        Download APK
                       </a>
                     )}
                     {project.github && (

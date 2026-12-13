@@ -43,6 +43,10 @@ test("verified project URLs preserved accurately", () => {
   assert.match(content, /github: "https:\/\/github\.com\/roshang0340\/Smart-Reminder"/);
   assert.match(content, /demo: "https:\/\/smart-reminder-zjft\.onrender\.com\/"/);
   assert.match(content, /github: "https:\/\/github\.com\/roshang0340\/Travel-Tracker"/);
+  assert.match(
+    content,
+    /apk: "https:\/\/drive\.google\.com\/file\/d\/1q5Y48782JU8T_YjV0aKeLe5iV10h0fpa\/view\?usp=drivesdk"/
+  );
   assert.match(content, /demo: "https:\/\/vaanix-ai-ld0u\.onrender\.com\/"/);
   assert.match(
     content,

@@ -26,18 +26,22 @@ const siteUrl =
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Roshan G — Full-Stack Developer & AI Product Builder",
+  title: "Roshan G — Portfolio",
   description:
     "Explore Roshan G's full-stack applications, AI experiments, professional experience and selected projects.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Roshan G — Developer & AI Product Builder",
+    title: "Roshan G — Portfolio",
     description: "Selected projects, experience and experiments.",
     type: "website",
     url: siteUrl,
   },
   robots: { index: true, follow: true },
-  icons: { icon: "/favicon.svg" },
+  icons: {
+    icon: [{ url: "/favicon.svg?v=3", type: "image/svg+xml" }],
+    shortcut: "/favicon.svg?v=3",
+    apple: "/favicon.svg?v=3",
+  },
 };
 
 const introGuardScript = `

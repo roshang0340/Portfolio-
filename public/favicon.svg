@@ -1,1 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#11131a"/><text x="32" y="43" fill="#ece8fa" font-family="Arial,sans-serif" font-size="27" font-weight="bold" text-anchor="middle">RG</text><circle cx="52" cy="49" r="4" fill="#a594eb"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="68%">
+      <stop offset="0%" stop-color="#182038"/>
+      <stop offset="100%" stop-color="#06080f"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff4d6"/>
+      <stop offset="50%" stop-color="#f2c46d"/>
+      <stop offset="100%" stop-color="#d48c32"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+
+  <!-- Bold edge-to-edge golden eclipse ring -->
+  <circle cx="32" cy="32" r="27" stroke="url(#gold)" stroke-width="3.4"/>
+
+  <!-- Guiding star accent -->
+  <circle cx="51" cy="13" r="3.4" fill="#ffe9b5"/>
+
+  <!-- Large high-contrast RG monogram for 16x16 tab legibility -->
+  <text
+    x="31.5"
+    y="43.5"
+    fill="#fffdf7"
+    font-family="Space Grotesk, Inter, system-ui, -apple-system, sans-serif"
+    font-size="31"
+    font-weight="800"
+    letter-spacing="-1.5"
+    text-anchor="middle"
+  >RG</text>
+</svg>
