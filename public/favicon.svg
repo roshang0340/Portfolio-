@@ -1,14 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
-  <rect width="100" height="100" rx="22" ry="22" fill="#1565C0"/>
-  <text
-    x="50"
-    y="73"
-    font-family="Arial, sans-serif"
-    font-size="68"
-    font-weight="800"
-    fill="white"
-    text-anchor="middle"
-    dominant-baseline="auto"
-    letter-spacing="-2"
-  >R</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#11131a"/><text x="32" y="43" fill="#ece8fa" font-family="Arial,sans-serif" font-size="27" font-weight="bold" text-anchor="middle">RG</text><circle cx="52" cy="49" r="4" fill="#a594eb"/></svg>

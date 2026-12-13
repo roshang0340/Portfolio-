@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Roshan G. — Portfolio Redesign V2
 
-## Getting Started
+An independent **Next.js 16 + React 19 + TypeScript + Three.js** portfolio project, based on the stack and public information from `roshang0340/Portfolio-`. It is a **new, separate implementation**, not a byte-for-byte clone or replacement of the existing repository.
 
-First, run the development server:
+## What's included
+
+- Hybrid dark hero / light editorial content / dark GitHub and footer.
+- Procedural WebGL cinematic intro: 3D black-hole event horizon, particle accretion disk, star field, animated camera journey, cylinder-geometry wormhole shader; skip, first-view-per-tab, reduced motion and graceful fallback.
+- Seven projects, with working links where provided. ComicCraft AI has source link only (no demo).
+- Google Student Ambassador, cybersecurity internship, education, skill and certification sections.
+- Live GitHub follower/repository counts fetched from the **public GitHub API** (no fabricated activity graph).
+- Responsive navigation, accessible landmarks, meta tags, sitemap and robots file.
+- Safe contact links. No fake email form or secret keys embedded in client code.
+
+## Run locally
+
+Requires Node.js 20.9+ (Node 22 recommended).
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Run checks:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm test
+npm run lint
+npm run build
+```
 
-## Learn More
+> Note: This archive was generated in an environment without npm registry/network access. Automated content tests were run, but npm install, lint and Next production build could not be executed here. Please run those locally before deploying.
 
-To learn more about Next.js, take a look at the following resources:
+## Deploy / push safely
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Do not copy this project over the existing main branch without reviewing differences.**
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Recommended path, with the existing repo already cloned:
 
-## Deploy on Vercel
+```bash
+cd Portfolio-
+git checkout main
+git pull origin main
+git checkout -b portfolio-redesign-v2
+mkdir -p redesign-v2
+# Unzip/copy the contents of Portfolio-Redesign-V2 into redesign-v2/
+git add redesign-v2
+git commit -m "Add standalone hybrid portfolio redesign v2"
+git push -u origin portfolio-redesign-v2
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Because it is a nested Next.js project, run it using `cd redesign-v2 && npm install && npm run dev`. A deployed root project will still use the **old site** until you explicitly change deployment configuration. If you want to REPLACE your existing site, first review and migrate its features, then update the selected deploy branch/site base directory **only with approval**.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Before publishing
+
+1. Check descriptions/technology claims against each project repository. Deliberately conservative summaries are used where live feature verification wasn't available.
+2. Add actual project screenshots; visual cards are **original CSS illustrations**, not real application captures.
+3. Put your real résumé at `public/resume.pdf` and wire its link in `src/lib/content.ts` only if you have the PDF.
+4. Add `NEXT_PUBLIC_CONTACT_EMAIL` to `.env.local` or environment settings if you'd like a direct mail link. Do not set private API keys with `NEXT_PUBLIC_`.
+5. Verify credential issuer URLs before adding individual credential buttons; listing text currently comes from the supplied LinkedIn screenshots.
+6. Validate responsive behavior and splash performance on an actual low-powered phone; reduce particle counts if needed.
+7. GitHub public API can be rate-limited; unavailable metrics display a dash, not invented values.
+
+## Project layout
+
+```
+src/app/          Page, metadata, SEO and global styles
+src/components/   Portfolio interface and WebGL intro
+src/lib/          Curated project and profile content
+public/           Favicon and your future assets
+tests/            Content integrity tests
+```
+
+## Important limitations
+
+- No backend contact submission, CMS or portfolio generator is included in this standalone redesign.
+- Splash is a stylized real-time 3D artistic visualization, not an astrophysically correct general relativistic simulation.
+- No production Netlify deployment was made.

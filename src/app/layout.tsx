@@ -1,48 +1,70 @@
 import type { Metadata } from "next";
-import { Outfit, Inter } from "next/font/google";
+import { Cinzel, Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
-
-const outfit = Outfit({
-  subsets: ["latin"],
-  variable: "--font-outfit",
-  weight: ["300", "400", "500", "600", "700", "800", "900"],
-});
 
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
-  weight: ["300", "400", "500", "600", "700"],
+  display: "swap",
 });
 
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  variable: "--font-space-grotesk",
+  display: "swap",
+});
+
+const cinzel = Cinzel({
+  subsets: ["latin"],
+  weight: ["600", "700"],
+  variable: "--font-gypsy",
+  display: "swap",
+});
+
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://portfolioforroshang.netlify.app";
+
 export const metadata: Metadata = {
-  title: "Roshan G Portfolio",
-  description: "Explore the developer portfolio of Roshan G, featuring production AI SaaS applications (Smart Reminder, AI List Maker), AWS cloud configurations, and GitHub analytics. Powered by Gemini AI.",
-  keywords: ["Roshan G", "Developer Portfolio", "Full-Stack Engineer", "AI Developer", "SaaS Developer", "AWS Certified Cloud Practitioner", "Mailam Engineering College", "Smart Reminder App"],
-  authors: [{ name: "Roshan G" }],
-  icons: {
-    icon: [
-      { url: "/favicon.svg", type: "image/svg+xml" },
-    ],
-    shortcut: "/favicon.svg",
-    apple: "/favicon.svg",
-  },
+  metadataBase: new URL(siteUrl),
+  title: "Roshan G. — Full-Stack Developer & AI Product Builder",
+  description:
+    "Explore Roshan G.'s full-stack applications, AI experiments, professional experience and selected projects.",
+  alternates: { canonical: "/" },
   openGraph: {
-    title: "Roshan G Portfolio",
-    description: "Explore the developer portfolio of Roshan G, featuring production AI SaaS applications.",
+    title: "Roshan G. — Developer & AI Product Builder",
+    description: "Selected projects, experience and experiments.",
     type: "website",
+    url: siteUrl,
   },
+  robots: { index: true, follow: true },
+  icons: { icon: "/favicon.svg" },
 };
+
+const introGuardScript = `
+(function(){
+  try {
+    var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduced) {
+      document.documentElement.dataset.introPending = "1";
+      window.setTimeout(function(){ delete document.documentElement.dataset.introPending; }, 2500);
+    }
+  } catch (e) {}
+})();
+`;
 
 export default function RootLayout({
   children,
-}: {
-  children: React.ReactNode;
-}) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${outfit.variable} ${inter.variable} dark scroll-smooth`}>
-      <body className="bg-[#09090B] text-[#FAFAFA] antialiased">
-        {children}
-      </body>
+    <html
+      lang="en"
+      className={`${inter.variable} ${spaceGrotesk.variable} ${cinzel.variable}`}
+      suppressHydrationWarning
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: introGuardScript }} />
+      </head>
+      <body>{children}</body>
     </html>
   );
 }
